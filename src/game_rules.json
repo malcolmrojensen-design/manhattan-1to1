@@ -1,0 +1,234 @@
+{
+ "minecraft:spawn_wandering_traders": [
+  1,
+  1
+ ],
+ "minecraft:block_drops": [
+  1,
+  1
+ ],
+ "minecraft:reduced_debug_info": [
+  1,
+  0
+ ],
+ "minecraft:show_death_messages": [
+  1,
+  1
+ ],
+ "minecraft:spawner_blocks_work": [
+  1,
+  1
+ ],
+ "minecraft:spawn_monsters": [
+  1,
+  1
+ ],
+ "minecraft:tnt_explodes": [
+  1,
+  1
+ ],
+ "minecraft:player_movement_check": [
+  1,
+  1
+ ],
+ "minecraft:immediate_respawn": [
+  1,
+  0
+ ],
+ "minecraft:spread_vines": [
+  1,
+  1
+ ],
+ "minecraft:block_explosion_drop_decay": [
+  1,
+  1
+ ],
+ "minecraft:max_entity_cramming": [
+  3,
+  24
+ ],
+ "minecraft:forgive_dead_players": [
+  1,
+  1
+ ],
+ "minecraft:fall_damage": [
+  1,
+  1
+ ],
+ "minecraft:send_command_feedback": [
+  1,
+  1
+ ],
+ "minecraft:global_sound_events": [
+  1,
+  1
+ ],
+ "minecraft:elytra_movement_check": [
+  1,
+  1
+ ],
+ "minecraft:fire_spread_radius_around_player": [
+  3,
+  128
+ ],
+ "minecraft:freeze_damage": [
+  1,
+  1
+ ],
+ "minecraft:natural_health_regeneration": [
+  1,
+  1
+ ],
+ "minecraft:mob_explosion_drop_decay": [
+  1,
+  1
+ ],
+ "minecraft:players_nether_portal_default_delay": [
+  3,
+  80
+ ],
+ "minecraft:mob_drops": [
+  1,
+  1
+ ],
+ "minecraft:log_admin_commands": [
+  1,
+  1
+ ],
+ "minecraft:mob_griefing": [
+  1,
+  1
+ ],
+ "minecraft:pvp": [
+  1,
+  1
+ ],
+ "minecraft:spawn_mobs": [
+  1,
+  1
+ ],
+ "minecraft:spectators_generate_chunks": [
+  1,
+  1
+ ],
+ "minecraft:players_nether_portal_creative_delay": [
+  3,
+  0
+ ],
+ "minecraft:players_sleeping_percentage": [
+  3,
+  100
+ ],
+ "minecraft:max_command_sequence_length": [
+  3,
+  65536
+ ],
+ "minecraft:advance_weather": [
+  1,
+  1
+ ],
+ "minecraft:max_block_modifications": [
+  3,
+  32768
+ ],
+ "minecraft:max_command_forks": [
+  3,
+  65536
+ ],
+ "minecraft:drowning_damage": [
+  1,
+  1
+ ],
+ "minecraft:locator_bar": [
+  1,
+  1
+ ],
+ "minecraft:command_block_output": [
+  1,
+  1
+ ],
+ "minecraft:show_advancement_messages": [
+  1,
+  1
+ ],
+ "minecraft:respawn_radius": [
+  3,
+  10
+ ],
+ "minecraft:raids": [
+  1,
+  1
+ ],
+ "minecraft:spawn_phantoms": [
+  1,
+  1
+ ],
+ "minecraft:max_snow_accumulation_height": [
+  3,
+  1
+ ],
+ "minecraft:limited_crafting": [
+  1,
+  0
+ ],
+ "minecraft:allow_entering_nether_using_portals": [
+  1,
+  1
+ ],
+ "minecraft:lava_source_conversion": [
+  1,
+  0
+ ],
+ "minecraft:tnt_explosion_drop_decay": [
+  1,
+  0
+ ],
+ "minecraft:universal_anger": [
+  1,
+  0
+ ],
+ "minecraft:keep_inventory": [
+  1,
+  0
+ ],
+ "minecraft:spawn_patrols": [
+  1,
+  1
+ ],
+ "minecraft:random_tick_speed": [
+  3,
+  3
+ ],
+ "minecraft:fire_damage": [
+  1,
+  1
+ ],
+ "minecraft:entity_drops": [
+  1,
+  1
+ ],
+ "minecraft:advance_time": [
+  1,
+  1
+ ],
+ "minecraft:command_blocks_work": [
+  1,
+  1
+ ],
+ "minecraft:spawn_wardens": [
+  1,
+  1
+ ],
+ "minecraft:water_source_conversion": [
+  1,
+  1
+ ],
+ "minecraft:projectiles_can_break_blocks": [
+  1,
+  1
+ ],
+ "minecraft:ender_pearls_vanish_on_death": [
+  1,
+  1
+ ]
+}
